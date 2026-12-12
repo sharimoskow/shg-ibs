@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.venv/
+venv/
+
+# results: keep the figures and the error tables of the runs in the paper
+output/*
+!output/paper_figures/
+!output/hc_gaussian_g0.35/
+!output/hc_gaussian_g0.5/
+!output/hc_gaussian_g0.6/
+!output/hc_piecewise_g0.3/
+!output/full_shg_g1_a002/
+!output/full_shg_g1_a006/
+!output/full_shg_g05_a006/
+output/hc_*/*
+output/full_shg_*/*
+!output/hc_*/summary.csv
+!output/hc_*/parameters.csv
+!output/full_shg_*/summary.csv
+!output/full_shg_*/parameters.csv
