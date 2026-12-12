@@ -1,0 +1,15 @@
+example,piecewise
+bc,impedance
+inverse_grid,64
+forward_grid,128
+frequencies,0.7500 1.5455 2.3409 3.1364 3.9318 4.7273 5.5227 6.3182 7.1136 7.9091 8.7045 9.5000
+sources_per_side,5
+source_width,0.1
+gamma,0.3
+cutoff,0.03
+retained,277
+unknowns,3844
+noise,0.001
+first_born_grid_mismatch,0.04104904105581567
+nonlinear_part_of_data,0.20640684067817355
+seconds,184

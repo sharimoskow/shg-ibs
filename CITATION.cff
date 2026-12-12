@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Inverse Born series for second harmonic generation"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/sharimoskow/shg-ibs"
+authors:
+  - family-names: McNeill
+    given-names: Ross
+    affiliation: "Department of Mathematics, Drexel University"
+  - family-names: Moskow
+    given-names: Shari
+    affiliation: "Department of Mathematics, Drexel University"
+  - family-names: Schotland
+    given-names: John C.
+    affiliation: "Department of Mathematics and Department of Physics, Yale University"
+preferred-citation:
+  type: article
+  title: "Forward and inverse Born series for scattering problems with second harmonic generation"
+  authors:
+    - family-names: McNeill
+      given-names: Ross
+    - family-names: Moskow
+      given-names: Shari
+    - family-names: Schotland
+      given-names: John C.
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.38949"
+  url: "https://arxiv.org/abs/2611.38949"

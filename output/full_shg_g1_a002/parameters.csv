@@ -1,0 +1,12 @@
+gamma,1.0
+eta1_amplitude,0.02
+eta2_amplitude,0.1
+cutoff,0.03
+retained_eta1,113
+retained_eta2,277
+noise,0.001
+nonlinear_fundamental,0.11750977853537325
+nonlinear_sh,0.12257070174045727
+inverse_grid,64
+forward_grid,128
+seconds,151
